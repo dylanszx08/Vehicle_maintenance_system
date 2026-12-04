@@ -1,0 +1,3 @@
+WXX 1234|Proton Saga|John Doe|0123456789
+VAA 8888|Honda Civic|Jane Smith|0198765432
+BCC 9999|Toyota Vios|Ahmad Ali|0171112233
