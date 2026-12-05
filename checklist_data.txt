@@ -1,6 +1,0 @@
-BOOKING|S001|VDE8991|HONDA CITY|Completed
-TASK|S001|General Vehicle Inspection|100.00|True
-TASK|S001|Brake System Maintenance|180.00|True
-TASK|S001|General Vehicle Inspection|100.00|True
-BOOKING|S002|ASM6767|miata|Pending
-TASK|S002|Battery & Electrical Diagnostic|300.00|False
